@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quayra documentation</title>
+<meta name="description" content="How to install, use, and configure Quayra, the Dock, top bar, Start, and launcher for Windows.">
+<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header wrap">
+  <a class="brand" href="./">
+    <picture><source srcset="img/quayra-icon-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/quayra-icon-light.svg" width="36" height="36" alt=""></picture>
+    Quayra
+  </a>
+  <nav aria-label="Main" class="site-header">
+    <a href="./#features">Features</a>
+    <a href="docs.html" aria-current="page">Documentation</a>
+    <a href="https://github.com/mcilhm/quayra">Source code</a>
+  </nav>
+</header>
+
+<div class="wrap docs">
+<nav aria-label="On this page">
+  <ul>
+    <li><a href="#install">Install</a></li>
+    <li><a href="#dock">Dock</a></li>
+    <li><a href="#start">Start</a></li>
+    <li><a href="#launcher">Launcher</a></li>
+    <li><a href="#top-bar">Top bar</a></li>
+    <li><a href="#appearance">Appearance</a></li>
+    <li><a href="#hot-corners">Hot corners</a></li>
+    <li><a href="#keyboard">Keyboard</a></li>
+    <li><a href="#configuration">Configuration file</a></li>
+    <li><a href="#privacy">Privacy</a></li>
+    <li><a href="#problems">Problems</a></li>
+    <li><a href="#build">Build it yourself</a></li>
+    <li><a href="#credits">Licenses and credits</a></li>
+  </ul>
+</nav>
+
+<main id="content">
+<article>
+<h1>Documentation</h1>
+
+<section id="install">
+<h2>Install</h2>
+<p>You need Windows 10 (1809 or newer) or Windows 11, 64-bit.</p>
+<ol>
+  <li>Close Muelle, Raycast, or PowerToys Run if you use one of them. They want the same taskbar or the same <kbd>Alt</kbd> <kbd>Space</kbd> shortcut.</li>
+  <li>Download <code>Quayra-Setup-&lt;version&gt;.exe</code> from the <a href="https://github.com/mcilhm/quayra/releases/latest">latest release</a> and run it. It needs no administrator rights and installs over an older version.</li>
+  <li>Windows may warn about an unknown publisher, because the file is not signed. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
+</ol>
+<p>To start Quayra with Windows, turn on <b>Start with Windows</b> on the first page of Quayra settings. The switch also shows when Task Manager has turned the startup entry off.</p>
+<p>Remove Quayra in Windows settings under Apps. Your settings in <code>%APPDATA%\Quayra</code> are kept.</p>
+</section>
+
+<section id="dock">
+<h2>Dock</h2>
+<div class="table" tabindex="0" role="region" aria-label="Actions in the Dock"><table>
+  <thead><tr><th scope="col">Action</th><th scope="col">Result</th></tr></thead>
+  <tbody>
+    <tr><td>Click an icon</td><td>Opens the app, shows its window, or minimizes the active window</td></tr>
+    <tr><td>Point at an icon</td><td>Shows previews of its windows. Click one to switch to it, or × to close it</td></tr>
+    <tr><td>Right-click</td><td>Choose a window, open a new one, pin or unpin, close</td></tr>
+    <tr><td>Drag a pin</td><td>Changes the order</td></tr>
+    <tr><td>Drag a pin onto another</td><td>Puts both in a folder. You can rename the folder in <code>config.toml</code></td></tr>
+  </tbody>
+</table></div>
+<p>Quayra settings and Quit are in the menu of the Windows logo.</p>
+</section>
+
+<section id="start">
+<h2>Start</h2>
+<p>The Windows logo in the Dock opens Start on the whole screen, over a blurred copy of your wallpaper. The left panel has the time, the weather, the next prayer or event, your folders, and the power options. The right one has the search, your favorites, and all apps. Favorites are the apps you open most, followed by the ones in the Dock.</p>
+<div class="table" tabindex="0" role="region" aria-label="Actions in Start"><table>
+  <thead><tr><th scope="col">Action</th><th scope="col">Result</th></tr></thead>
+  <tbody>
+    <tr><td>Type</td><td>Searches like the launcher</td></tr>
+    <tr><td>Arrow keys, then <kbd>Enter</kbd></td><td>Chooses and opens an app</td></tr>
+    <tr><td><kbd>Tab</kbd></td><td>Goes to the folders and buttons on the left</td></tr>
+    <tr><td>Mouse wheel, <kbd>Page Up</kbd>, <kbd>Page Down</kbd></td><td>Turns the page</td></tr>
+    <tr><td>Right-click an app</td><td>Pins it to the Dock or removes it</td></tr>
+    <tr><td><kbd>Esc</kbd>, or a click next to the panels</td><td>Closes Start</td></tr>
+  </tbody>
+</table></div>
+<p>To open the small search window instead, turn off <b>Open Start on the whole screen</b> on the Start and search page.</p>
+<h3>The Windows key</h3>
+<p>On the same page you choose which Start the Windows logo and the Windows key open. The logo opens the one of Quayra unless you change it, the key the one of Windows. Shortcuts such as <kbd>Win</kbd> <kbd>E</kbd> still work. The Dock page can hide the logo.</p>
+<p>While a program that runs as administrator is active, Windows does not tell Quayra about the Windows key. Its own Start then shows for a moment before the one of Quayra takes its place. This needs the setting that hides the Windows taskbar.</p>
+</section>
+
+<section id="launcher">
+<h2>Launcher</h2>
+<p>Type the name of an app or file, a calculation such as <code>125 * 48</code>, or a command such as <code>lock</code>, <code>left half</code>, or <code>clipboard history</code>. Apps you use often move up.</p>
+<div class="table" tabindex="0" role="region" aria-label="Keys in the launcher"><table>
+  <thead><tr><th scope="col">Key</th><th scope="col">Function</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>Alt</kbd> <kbd>Space</kbd></td><td>Open or close the launcher</td></tr>
+    <tr><td><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>V</kbd></td><td>Clipboard history</td></tr>
+    <tr><td><kbd>Enter</kbd></td><td>Run, open, or paste</td></tr>
+    <tr><td><kbd>Ctrl</kbd> <kbd>Enter</kbd></td><td>Copy without pasting, or show a file in its folder</td></tr>
+    <tr><td><kbd>Ctrl</kbd> <kbd>Delete</kbd></td><td>Delete an entry from the clipboard history</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Go back or close</td></tr>
+  </tbody>
+</table></div>
+<p>To change the first two shortcuts, click them on the Start and search page and press the new keys.</p>
+</section>
+
+<section id="top-bar">
+<h2>Top bar</h2>
+<div class="table" tabindex="0" role="region" aria-label="Items of the top bar"><table>
+  <thead><tr><th scope="col">Item</th><th scope="col">What a click does</th></tr></thead>
+  <tbody>
+    <tr><td>Icon of the active app</td><td>Settings, Task Manager, lock, sleep, restart, shut down</td></tr>
+    <tr><td>Center</td><td>Opens the controls of the song that is playing, or the calendar for a prayer or event in the next 20 minutes</td></tr>
+    <tr><td>Shelf</td><td>Shows the files you parked. Drag a file onto the bar to park it, and drag it out to use it</td></tr>
+    <tr><td>Search, Task View</td><td>Opens the launcher or all windows</td></tr>
+    <tr><td>Arrow</td><td>Tray icons of all apps, with click, double click, and right click</td></tr>
+    <tr><td>Network, volume, battery</td><td>Wi-Fi, Bluetooth, volume, brightness, media, dark mode, CPU and memory load, battery of Bluetooth devices</td></tr>
+    <tr><td>Weather or clock</td><td>Calendar, prayer times, and agenda</td></tr>
+    <tr><td>Bell</td><td>Notifications, grouped by app. Older ones are folded away under the newest</td></tr>
+  </tbody>
+</table></div>
+<p>A microphone or camera icon appears while an app uses one. The keyboard language appears if you have more than one. Choose the place of each item in Quayra settings, on the Top bar page.</p>
+<p>To give windows the whole height of the screen, turn on <b>Hide the top bar when a window covers it</b> on the same page. The bar comes back when the pointer rests at the top edge.</p>
+
+<h3>Lists in the quick controls</h3>
+<p>Click <b>Wi-Fi</b>, <b>Bluetooth</b>, or the arrow next to the volume for a list. The round symbol of Wi-Fi and Bluetooth turns them on and off.</p>
+<div class="table" tabindex="0" role="region" aria-label="Lists in the quick controls"><table>
+  <thead><tr><th scope="col">List</th><th scope="col">What it shows and does</th></tr></thead>
+  <tbody>
+    <tr><td>Wi-Fi</td><td>Networks nearby. Click a saved one to connect. For a new one, the list of Windows opens and asks for the password</td></tr>
+    <tr><td>Bluetooth</td><td>Paired devices, whether they are connected, and their battery. Connect and pair them in Bluetooth settings</td></tr>
+    <tr><td>Sound output</td><td>Speakers and headphones. Click one to use it</td></tr>
+  </tbody>
+</table></div>
+<p>Windows 11 only shows networks to apps while location access is on.</p>
+
+<h3>Shelf and tray icons</h3>
+<p>The shelf remembers where files are. It does not copy or move them, and it is empty again after you quit Quayra.</p>
+<p>When Quayra starts, it asks running apps to send their tray icons again. Some apps ignore this. Their icons appear after you restart those apps, or if Quayra starts before them.</p>
+</section>
+
+<section id="appearance">
+<h2>Appearance</h2>
+<div class="table" tabindex="0" role="region" aria-label="Pages of Quayra settings"><table>
+  <thead><tr><th scope="col">Page</th><th scope="col">Choices</th></tr></thead>
+  <tbody>
+    <tr><td>Appearance</td><td>Light, dark, or like Windows; eight accent colors; animations on or off</td></tr>
+    <tr><td>Wallpaper</td><td>16 photos in 4K, changed by hand or by Windows every 30 minutes, hour, or day</td></tr>
+    <tr><td>Dock</td><td>Floating, Glass, Solid, Capsule, Panel, or Icons only; six icon styles; three ways to mark running apps</td></tr>
+    <tr><td>Top bar</td><td>Full width, Glass, Solid, Floating, or Islands; six icon styles; its height; the clock</td></tr>
+  </tbody>
+</table></div>
+<p>The icon styles are Original, Color tiles, Color circles, Glass, Monochrome, and Accent color. A color tile takes a color that suits its icon. The Dock and the top bar each have their own style, and Start follows the Dock.</p>
+<p>Windows 11 keeps a wallpaper for each virtual desktop. A photo you choose in Quayra appears on the others as soon as you go there. If you then choose another one for a desktop in Windows settings, it stays.</p>
+<p>Put your own pictures into the same folder with <b>Open folder</b> on the Wallpaper page.</p>
+</section>
+
+<section id="hot-corners">
+<h2>Hot corners</h2>
+<p>Each corner of the screen can open Start, Task View, the notifications, or the quick controls, show the desktop, lock the PC, or take a screenshot. Set them on the General page. Hot corners pause while an app fills the screen.</p>
+</section>
+
+<section id="keyboard">
+<h2>Keyboard</h2>
+<p>Everything in the panels and in Quayra settings works without a mouse. <kbd>Tab</kbd> moves, <kbd>Enter</kbd> or <kbd>Space</kbd> presses, the arrow keys change sliders and choices, and <kbd>Esc</kbd> closes a panel.</p>
+<p>Open the panels from the launcher with the commands <code>quick controls</code>, <code>notifications</code>, <code>calendar</code>, <code>tray icons</code>, <code>shelf</code>, and <code>system menu</code>.</p>
+</section>
+
+<section id="configuration">
+<h2>Configuration file</h2>
+<p>Most options are in Quayra settings. The rest are in <code>%APPDATA%\Quayra\config.toml</code>. Open the file with the command <b>Open configuration file</b>, then run <b>Reload configuration</b>. If there is a <code>config.toml</code> next to <code>quayra.exe</code>, Quayra uses that one.</p>
+<p>Saving from Quayra settings removes the comments in the file.</p>
+
+<h3>Search more folders</h3>
+<p>Quayra always searches Desktop, Documents, Downloads, Pictures, Music, and Videos.</p>
+<pre tabindex="0"><code>[files]
+folders = ['D:\Projects']</code></pre>
+
+<h3>Quicklinks</h3>
+<p>Type the keyword and then what you look for, such as <code>gh slint</code>.</p>
+<pre tabindex="0"><code>[[quicklinks]]
+name = "GitHub"
+keyword = "gh"
+url = "https://github.com/search?q={query}"</code></pre>
+
+<h3>Snippets</h3>
+<pre tabindex="0"><code>[[snippets]]
+name = "Office address"
+keyword = "address"
+text = """
+1 Example Street
+Jakarta"""</code></pre>
+
+<h3>A city that is not in the list</h3>
+<p>Prayer times and the weather need its coordinates.</p>
+<pre tabindex="0"><code>[location]
+city = "Lembang"
+latitude = -6.81
+longitude = 107.62</code></pre>
+</section>
+
+<section id="privacy">
+<h2>Privacy</h2>
+<ul>
+  <li>The clipboard history holds text, images, and file paths. It stays on your PC, encrypted for your Windows account. Quayra skips what password managers mark as secret. Turn it off in Quayra settings, or run <b>Clear clipboard history</b>.</li>
+  <li>Screen time records app names and durations for 30 days, never window titles. Turn it off or clear it on the Screen time page.</li>
+  <li>Prayer times are calculated on your PC.</li>
+  <li>The weather is off by default. It contacts <code>api.open-meteo.com</code> with coordinates rounded to about 11 km.</li>
+  <li>The agenda is off by default. It contacts only the iCal address you enter, which Quayra stores encrypted and outside <code>config.toml</code>.</li>
+</ul>
+</section>
+
+<section id="problems">
+<h2>Problems</h2>
+<h3>The Windows taskbar does not come back</h3>
+<p>It comes back when you quit Quayra, and also after a crash. If it does not, run this in PowerShell:</p>
+<pre tabindex="0"><code>&amp; "$env:LOCALAPPDATA\Programs\Quayra\quayra.exe" --restore</code></pre>
+<h3>Something else</h3>
+<p>Describe it in the <a href="https://github.com/mcilhm/quayra/issues">issues on GitHub</a>, with your version of Windows and of Quayra. The version is at the top of Quayra settings.</p>
+</section>
+
+<section id="build">
+<h2>Build it yourself</h2>
+<p>You need <a href="https://rustup.rs">Rust</a> and the Visual Studio Build Tools with the C++ workload.</p>
+<pre tabindex="0"><code>git clone https://github.com/mcilhm/quayra
+cd quayra
+.\scripts\install.ps1</code></pre>
+<p>The script builds Quayra, installs it in <code>%LOCALAPPDATA%\Programs\Quayra</code>, and adds a Start menu shortcut. Run it with <code>-Uninstall</code> to remove Quayra.</p>
+<p>If the build stops with <code>STATUS_STACK_BUFFER_OVERRUN</code>, the computer ran out of memory. Close a few large apps and run the script again.</p>
+<p>The <a href="https://github.com/mcilhm/quayra/blob/main/docs/superpowers/specs/2026-12-23-quayra-design.md">design document</a> explains how Quayra works and why.</p>
+</section>
+
+<section id="credits">
+<h2>Licenses and credits</h2>
+<p>Quayra is under the <a href="https://github.com/mcilhm/quayra/blob/main/LICENSE">MIT license</a>. It contains the work of others:</p>
+<ul>
+  <li><a href="https://slint.dev">Slint</a> draws the interface. Quayra uses it under the Slint Royalty-free Desktop, Mobile, and Web Applications License 2.0.</li>
+  <li>nucleo-matcher ranks the search results. It is under the Mozilla Public License 2.0 and unchanged. Its source code is on <a href="https://crates.io/crates/nucleo-matcher">crates.io</a>.</li>
+  <li>The other Rust libraries are under MIT, Apache 2.0, BSD, Zlib, Boost, Unicode, and similar licenses. <a href="https://github.com/mcilhm/quayra/blob/main/THIRD-PARTY-LICENSES.txt">THIRD-PARTY-LICENSES.txt</a> names each one with its license.</li>
+  <li>The wallpapers are under CC0 or in the public domain. The <a href="./#wallpapers">photographers</a> are on the start page.</li>
+  <li>Weather data comes from <a href="https://open-meteo.com">Open-Meteo.com</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+</ul>
+<a class="badge" href="https://slint.dev"><picture><source srcset="img/MadeWithSlint-logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/MadeWithSlint-logo-light.svg" width="212" height="97" alt="Made with Slint"></picture></a>
+</section>
+</article>
+</main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Windows and the app icons belong to Microsoft. Quayra is not connected with Microsoft.</p>
+    <a href="./">Start page</a>
+    <a href="https://github.com/mcilhm/quayra/issues">Report a problem</a>
+    <a href="https://github.com/mcilhm/quayra">Source code</a>
+  </div>
+</footer>
+</body>
+</html>

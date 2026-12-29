@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quayra: a Dock, a top bar, and Start for Windows</title>
+<meta name="description" content="Quayra replaces the Windows taskbar with a Dock, a top bar, a full screen Start, and a launcher. Free and open source, for Windows 10 and 11.">
+<meta property="og:title" content="Quayra: a Dock, a top bar, and Start for Windows">
+<meta property="og:description" content="Replaces the Windows taskbar. Free and open source, for Windows 10 and 11.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quayra.github.io/">
+<meta property="og:image" content="https://quayra.github.io/img/desktop-dark.webp">
+<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header wrap">
+  <a class="brand" href="./">
+    <picture><source srcset="img/quayra-icon-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/quayra-icon-light.svg" width="36" height="36" alt=""></picture>
+    Quayra
+  </a>
+  <nav aria-label="Main" class="site-header">
+    <a href="#features">Features</a>
+    <a href="docs.html">Documentation</a>
+    <a href="https://github.com/mcilhm/quayra">Source code</a>
+  </nav>
+</header>
+
+<main id="content">
+  <section class="hero wrap">
+    <h1>A Dock, a top bar, and a new Start for Windows</h1>
+    <p class="lead">Quayra takes the place of the Windows taskbar. Your apps move into a Dock, everything else into a slim bar at the top, and one shortcut finds the rest.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/mcilhm/quayra/releases/latest">Download for Windows</a>
+      <a class="quiet" href="docs.html#install">How to install it</a>
+    </div>
+    <p class="facts">Free and open source. Windows 10 (1809 or newer) and Windows 11, 64-bit. No administrator rights needed.</p>
+    <div class="quay">
+      <picture><source srcset="img/desktop-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/desktop-light.webp" width="2000" height="1250" alt="A desktop with Quayra: the top bar with the next prayer time in the middle, the open quick controls below it on the right, and the Dock at the bottom with an enlarged icon under the pointer." fetchpriority="high"></picture>
+    </div>
+  </section>
+
+  <section class="feature wrap" id="features">
+    <h2>Start shows all your apps at once</h2>
+    <p class="lead">Click the Windows logo in the Dock, or press the Windows key if you hand it over to Quayra. The day is on the left: time, weather, the next prayer or event, and your folders. Your apps are on the right, with the ones you open most in the first row.</p>
+    <div class="quay">
+      <picture><source srcset="img/start-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/start-light.webp" width="2000" height="1250" loading="lazy" alt="Start on the whole screen over a blurred wallpaper. A panel on the left with the clock, weather, and folders, and a panel on the right with a search field, favorites, and all apps."></picture>
+    </div>
+  </section>
+
+  <section class="feature wrap beside">
+    <div class="text">
+      <h2>Type a few letters instead of looking for it</h2>
+      <p class="lead">The launcher finds apps, files, and commands, solves calculations, and keeps what you copied. Apps you use often move up.</p>
+      <dl class="keys">
+        <dt><kbd>Alt</kbd> <kbd>Space</kbd></dt><dd>Open the launcher from anywhere</dd>
+        <dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>V</kbd></dt><dd>Clipboard history: text, images, and files</dd>
+        <dt><code>125 * 48</code></dt><dd>Calculate, then press Enter to copy the result</dd>
+        <dt><code>left half</code></dt><dd>Move the active window</dd>
+      </dl>
+    </div>
+    <div class="quay">
+      <picture><source srcset="img/launcher-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/launcher-light.webp" width="1500" height="1033" loading="lazy" alt="The launcher with the letters “ca” typed. Camera is the first result, followed by Calendar and Calculator."></picture>
+    </div>
+  </section>
+
+  <section class="feature wrap">
+    <h2>The top bar keeps the rest one click away</h2>
+    <p class="lead">Song, clock, weather, tray icons, and a shelf for files you want to carry from one app to the next. Choose what appears and on which side.</p>
+    <div class="panels">
+      <figure>
+        <picture><source srcset="img/controls-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/controls-light.webp" width="680" height="906" loading="lazy" alt="Quick controls with Wi-Fi, Bluetooth, dark mode, screenshot, volume, brightness, media buttons, and system load."></picture>
+        <figcaption><b>Quick controls</b> Networks, Bluetooth devices, and speakers open as lists. CPU, memory, and network load are below.</figcaption>
+      </figure>
+      <figure>
+        <picture><source srcset="img/calendar-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/calendar-light.webp" width="736" height="982" loading="lazy" alt="Calendar for December 2026 with the weather, five prayer times, and two agenda entries."></picture>
+        <figcaption><b>Calendar</b> With prayer times by the method of Kemenag, the weather, and events from an iCal address.</figcaption>
+      </figure>
+      <figure>
+        <picture><source srcset="img/notifications-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/notifications-light.webp" width="736" height="728" loading="lazy" alt="Notifications from three apps, each with its newest message."></picture>
+        <figcaption><b>Notifications</b> Grouped by app. Older ones are folded away under the newest.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature wrap">
+    <h2>Six Docks, and icons that match</h2>
+    <p class="lead">Combine any Dock style with any icon style. The top bar has five styles of its own, and both follow light and dark mode.</p>
+    <fieldset class="looks">
+      <legend class="skip">Dock style</legend>
+      <div class="stage quay">
+        <picture><source srcset="img/look-floating-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/look-floating-light.webp" width="1800" height="450" loading="lazy" alt="Floating Dock with original icons"></picture>
+        <picture><source srcset="img/look-tiles-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/look-tiles-light.webp" width="1800" height="450" loading="lazy" alt="Solid Dock with every icon on a color tile"></picture>
+        <picture><source srcset="img/look-circles-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/look-circles-light.webp" width="1800" height="450" loading="lazy" alt="Capsule Dock with every icon on a color circle"></picture>
+        <picture><source srcset="img/look-glass-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/look-glass-light.webp" width="1800" height="450" loading="lazy" alt="Glass Dock with monochrome icons"></picture>
+        <picture><source srcset="img/look-accent-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/look-accent-light.webp" width="1800" height="450" loading="lazy" alt="Floating Dock with icons in the accent color"></picture>
+        <picture><source srcset="img/look-clear-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/look-clear-light.webp" width="1800" height="450" loading="lazy" alt="Icons on the wallpaper without a Dock behind them"></picture>
+      </div>
+      <div class="choices">
+        <input type="radio" name="look" id="look-1" checked><label for="look-1">Floating, original icons</label>
+        <input type="radio" name="look" id="look-2"><label for="look-2">Solid, color tiles</label>
+        <input type="radio" name="look" id="look-3"><label for="look-3">Capsule, color circles</label>
+        <input type="radio" name="look" id="look-4"><label for="look-4">Glass, monochrome</label>
+        <input type="radio" name="look" id="look-5"><label for="look-5">Floating, accent color</label>
+        <input type="radio" name="look" id="look-6"><label for="look-6">Icons only</label>
+      </div>
+    </fieldset>
+  </section>
+
+  <section class="feature wrap">
+    <h2>What stays on your PC</h2>
+    <p class="lead">Almost everything. Quayra works offline until you turn on the weather or the agenda.</p>
+    <ul class="plain">
+      <li>The clipboard history is encrypted for your Windows account. Quayra skips what password managers mark as secret.</li>
+      <li>Screen time keeps app names and durations for 30 days, and never window titles.</li>
+      <li>Prayer times are calculated on your PC.</li>
+      <li>The weather asks open-meteo.com, with your location rounded to about 11 km. It is off by default.</li>
+      <li>The agenda reads only the iCal address you enter. It is off by default.</li>
+    </ul>
+  </section>
+
+  <section class="feature wrap" id="wallpapers">
+    <h2>16 wallpapers in 4K come with it</h2>
+    <p class="lead">Fourteen are under CC0, two are in the public domain. Neither asks for credit, but these people deserve it. Each name leads to the original.</p>
+    <ul class="photos">
+      <li><a href="https://commons.wikimedia.org/wiki/File:Summer_above_the_clouds_(Unsplash).jpg"><img src="img/photo-above-the-clouds.webp" width="480" height="300" loading="lazy" alt="Above the clouds"><span>Liane Metzler</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Clouds_sea_(Unsplash).jpg"><img src="img/photo-blue-haze.webp" width="480" height="300" loading="lazy" alt="Blue haze"><span>Alexandre Godreau</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Arthur_Poulin_2016-05-23_(Unsplash).jpg"><img src="img/photo-cliff-sunset.webp" width="480" height="300" loading="lazy" alt="Cliff sunset"><span>Arthur Poulin</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg"><img src="img/photo-cosmic-cliffs.webp" width="480" height="300" loading="lazy" alt="Cosmic cliffs"><span>NASA, ESA, CSA, and STScI</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Pink_sunset_over_a_river_town_(Unsplash).jpg"><img src="img/photo-crimson-hills.webp" width="480" height="300" loading="lazy" alt="Crimson hills"><span>MontyLov</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Red_path_along_blue_lake_(Unsplash).jpg"><img src="img/photo-forest-shore.webp" width="480" height="300" loading="lazy" alt="Forest shore"><span>Wil Stewart</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:The_forest_at_sunset_(Unsplash).jpg"><img src="img/photo-green-ridges.webp" width="480" height="300" loading="lazy" alt="Green ridges"><span>Jorge Illich-Gejo</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sunset_Half_Dome_Falls_(Unsplash).jpg"><img src="img/photo-half-dome.webp" width="480" height="300" loading="lazy" alt="Half dome"><span>Tommy Lisbin</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Large_mountain_lake_(Unsplash).jpg"><img src="img/photo-lake-ridges.webp" width="480" height="300" loading="lazy" alt="Lake ridges"><span>Robert Magnusson</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg"><img src="img/photo-matterhorn.webp" width="480" height="300" loading="lazy" alt="Matterhorn"><span>Sam Ferrara</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Stars_Galaxy_Rocky_Mountain_(Unsplash).jpg"><img src="img/photo-milky-way.webp" width="480" height="300" loading="lazy" alt="Milky way"><span>Jeremy Thomas</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Moraine_Lake_(Unsplash).jpg"><img src="img/photo-moraine-snow.webp" width="480" height="300" loading="lazy" alt="Moraine snow"><span>Andreea Chidu</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Utah_Dunes_Landscape_-_West_Desert_District.jpg"><img src="img/photo-rose-dunes.webp" width="480" height="300" loading="lazy" alt="Rose dunes"><span>Bob Wick, Bureau of Land Management</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Lake_Wenatchee_(Unsplash).jpg"><img src="img/photo-still-water.webp" width="480" height="300" loading="lazy" alt="Still water"><span>Anubhav Saxena</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Three-pronged_lake_(Unsplash).jpg"><img src="img/photo-teal-lake.webp" width="480" height="300" loading="lazy" alt="Teal lake"><span>Greg Shield</span></a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_forest_(Unsplash).jpg"><img src="img/photo-treetops.webp" width="480" height="300" loading="lazy" alt="Treetops"><span>Ozark Drones</span></a></li>
+    </ul>
+  </section>
+
+  <section class="feature wrap" id="license">
+    <h2>Free to use, read, and change</h2>
+    <p class="lead">Quayra is written in Rust and is under the <a href="https://github.com/mcilhm/quayra/blob/main/LICENSE">MIT license</a>. The interface is made with Slint, used under its royalty-free license. The other libraries are named with their licenses in <a href="https://github.com/mcilhm/quayra/blob/main/THIRD-PARTY-LICENSES.txt">THIRD-PARTY-LICENSES.txt</a>.</p>
+    <a class="badge" href="https://slint.dev"><picture><source srcset="img/MadeWithSlint-logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/MadeWithSlint-logo-light.svg" width="212" height="97" alt="Made with Slint"></picture></a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>The pictures show the real interface with sample data. Windows and the app icons belong to Microsoft. Quayra is not connected with Microsoft.</p>
+    <a href="docs.html">Documentation</a>
+    <a href="https://github.com/mcilhm/quayra/issues">Report a problem</a>
+    <a href="https://github.com/mcilhm/quayra">Source code</a>
+  </div>
+</footer>
+</body>
+</html>
