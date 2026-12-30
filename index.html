@@ -9,122 +9,62 @@
 <meta property="og:description" content="Replaces the Windows taskbar. Free and open source, for Windows 10 and 11.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://quayra.github.io/">
-<meta property="og:image" content="https://quayra.github.io/img/desktop-dark.webp">
-<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="img/wall-above-the-clouds.webp" media="(prefers-color-scheme: light)">
-<link rel="preload" as="image" href="img/wall-matterhorn.webp" media="(prefers-color-scheme: dark)">
+<meta property="og:image" content="https://quayra.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+<link rel="icon" href="img/quayra-icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#000000">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark";</script>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="site.js"></script>
 </head>
 <body class="home">
 <a class="skip" href="#content">Skip to content</a>
 
-<header class="topbar">
-  <a class="brand" href="#top">
-    <picture><source srcset="img/quayra-icon-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/quayra-icon-light.svg" width="28" height="28" alt=""></picture>
-    Quayra
-  </a>
-  <nav aria-label="Main">
-    <a href="docs.html">Documentation</a>
-    <a href="https://github.com/mcilhm/quayra">Source code</a>
+<header class="top">
+  <a class="brand" href="#content"><svg viewBox="78 110 356 292" aria-hidden="true"><path d="M158 126h14v38l-26 22q-10 10-10 30v52q0 20 10 30l26 22v38h-70V182a56 56 0 0 1 56-56M354 126h-14v38l26 22q10 10 10 30v52q0 20-10 30l-26 22v38h70V182a56 56 0 0 0-56-56M164 230h184v24H164zM86 372h340v18H86z" fill="currentColor"/><path d="M340 140l26 22v24l-26-22z" fill="var(--accent)"/></svg><span>Quayra</span></a>
+  <nav class="unfolds" aria-label="Main" data-menu>
+    <a href="#search">Features</a><a href="docs.html">Documentation</a><a href="#new">What’s new</a>
   </nav>
-  <time hidden></time>
+  <div class="tools">
+    <button type="button" class="find" data-find aria-label="Search the documentation" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 13l4.500 4.500M14.500 8.500a6 6 0 1 1-12 0 6 6 0 0 1 12 0z"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button type="button" class="icon-button" data-theme-button hidden></button>
+    <a class="icon-button wide-only" href="https://github.com/mcilhm/quayra" aria-label="Source code on GitHub" title="Source code"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 5.500L2 10l4.500 4.500M13.500 5.500L18 10l-4.500 4.500"/></svg></a>
+    <a class="get wide-only" href="https://github.com/mcilhm/quayra/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.500M5.800 8.500L10 12.700l4.200-4.200M4 16.500h12"/></svg>Download</a>
+  </div>
 </header>
 
 <main id="content">
-  <section class="hero" id="top">
-    <div class="glass">
-      <h1>Windows, without the taskbar</h1>
+  <section class="hero">
+    <h1>Windows, without the taskbar</h1>
+    <div>
       <p class="lead">Quayra puts your apps in a Dock and everything else in a slim bar at the top. One shortcut finds the rest.</p>
       <div class="actions">
         <a class="button" href="https://github.com/mcilhm/quayra/releases/latest">Download for Windows</a>
-        <a class="quiet" href="docs.html">Try it in the documentation</a>
+        <a class="quiet" href="docs.html">Read how it works</a>
       </div>
       <p class="facts">Free and open source. Windows 10 (1809 or newer) and Windows 11, 64-bit.</p>
     </div>
-    <picture class="flyout"><source srcset="img/controls-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/controls-light.webp" width="680" height="906" alt="The quick controls of Quayra with Wi-Fi, Bluetooth, volume, brightness, music, and system load."></picture>
   </section>
 
-  <section class="wrap" id="desktop">
-    <h2>The taskbar, sorted</h2>
-    <div class="columns">
-      <div><h3>Your apps are at the bottom</h3><p>The Dock shows what you pinned and what is open. Icons grow under the pointer, open windows have previews, and two pins dropped on each other become a folder.</p></div>
-      <div><h3>Everything else is at the top</h3><p>Clock, weather, network, volume, tray icons, and notifications share one slim bar. You choose what appears and on which side.</p></div>
+  <section class="playground" id="look" data-dock data-desktop>
+    <div class="caption">
+      <output>Click an item of the bar, use the Dock, or drop a file on an app.</output>
+      <div class="flip" role="group" aria-label="What is on this desktop" hidden><button type="button" data-show="windows">Windows taskbar</button><button type="button" data-show="quayra">Quayra</button><span></span></div>
     </div>
-    <picture class="grow"><source srcset="img/desktop-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/desktop-light.webp" width="2000" height="1250" loading="lazy" alt="A desktop with Quayra: the top bar, the open quick controls below it on the right, and the Dock at the bottom with an enlarged icon under the pointer."></picture>
-  </section>
-
-  <section class="bleed" id="start">
-    <div>
-      <h2>Start shows all your apps</h2>
-      <p class="lead">Click the Windows logo, or give Quayra the Windows key. Your day and your folders are on the left. Your apps are on the right, with the ones you open most in the first row.</p>
-      <p><a href="docs.html#start">What is where in Start</a></p>
-    </div>
-    <picture><source srcset="img/start-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/start-light.webp" width="2000" height="1250" loading="lazy" alt="Start on the whole screen: a panel with the clock, weather, and folders, and a panel with a search field, favorites, and all apps."></picture>
-  </section>
-
-  <section class="wrap search" id="search">
-    <h2>Type what you want</h2>
-    <p class="lead">An app, a file, a calculation, or a command such as moving a window. Go ahead, this one works.</p>
-    <div class="demo launcher" data-launcher hidden>
-      <div class="window">
-        <input type="text" role="combobox" aria-expanded="true" aria-controls="launcher-results" aria-autocomplete="list" aria-label="Search in a working copy of the launcher" placeholder="Search apps, files, or commands" autocomplete="off" autocapitalize="off" spellcheck="false">
-        <ul id="launcher-results" role="listbox" aria-label="Results"></ul>
-        <p class="hints"><span>Run <kbd>Enter</kbd></span><span>Choose <kbd>↑</kbd> <kbd>↓</kbd></span><span>Clear <kbd>Esc</kbd></span></p>
+    <div class="desktop" data-mode="quayra">
+      <picture><source srcset="img/wall-above-the-clouds.webp" media="not all"><img class="backdrop" src="img/wall-matterhorn.webp" width="1920" height="1200" alt="" fetchpriority="high"></picture>
+      <div class="files" role="group" aria-label="Files to drop on an app in the Dock">
+        <button type="button" class="file" data-file="0"><span>Beach.jpg</span></button>
+        <button type="button" class="file" data-file="1"><span>Holiday plan.txt</span></button>
       </div>
-      <output></output>
-      <div class="choices" role="group" aria-label="Examples">
-        <button type="button" data-try="ca">ca</button><button type="button" data-try="125 * 48">125 * 48</button><button type="button" data-try="left half">left half</button><button type="button" data-try="restart">restart</button>
-      </div>
+      <div class="quayra-bar"><picture><source srcset="img/bar-light.webp" media="not all"><img src="img/bar-dark.webp" width="2400" height="64" alt="The top bar with the active app, the next prayer, network, sound, battery, weather, notifications, and the clock"></picture></div>
+      <div class="dock-stage"><div class="strip"></div><div class="places" role="group" aria-label="Dock, a working copy"></div></div>
+      <div class="taskbar" aria-hidden="true"></div>
     </div>
-    <p class="keys">On your PC it opens with <kbd>Alt</kbd> <kbd>Space</kbd>, and with <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>V</kbd> on everything you copied.</p>
-  </section>
-
-  <section class="wrap" id="bar">
-    <h2>Click the bar for the details</h2>
-    <div class="panels">
-      <figure>
-        <div class="shot"><picture><source srcset="img/calendar-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/calendar-light.webp" width="736" height="982" loading="lazy" alt="Calendar for December 2026 with the weather, five prayer times, and two agenda entries."></picture></div>
-        <figcaption><h3>Calendar</h3>The weather, prayer times by the method of Kemenag, and events from an iCal address.</figcaption>
-      </figure>
-      <figure>
-        <div class="shot"><picture><source srcset="img/wifi-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/wifi-light.webp" width="680" height="502" loading="lazy" alt="A list of three Wi-Fi networks. The first one is connected."></picture><picture><source srcset="img/shelf-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/shelf-light.webp" width="640" height="264" loading="lazy" alt="The shelf with two files."></picture></div>
-        <figcaption><h3>Lists and the shelf</h3>Change the network, the speakers, or park files on the bar and drag them out in another app.</figcaption>
-      </figure>
-      <figure>
-        <div class="shot"><picture><source srcset="img/notifications-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/notifications-light.webp" width="736" height="728" loading="lazy" alt="Notifications from three apps, each with its newest message."></picture></div>
-        <figcaption><h3>Notifications</h3>Grouped by app, with older ones folded away under the newest.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="wrap" id="look">
-    <div class="split">
-      <div>
-        <h2>Change the look of this page</h2>
-        <p class="lead">These are settings of Quayra. Here they change the Dock below, the colors, and the theme. In the <a href="docs.html#dock">documentation</a> you can try them with real app icons.</p>
-      </div>
-      <form class="settings" data-look>
-        <fieldset><legend>Dock</legend><div class="choices">
-          <input type="radio" name="dock" id="dock-floating" value="floating" checked><label for="dock-floating">Floating</label><input type="radio" name="dock" id="dock-glass" value="glass"><label for="dock-glass">Glass</label><input type="radio" name="dock" id="dock-solid" value="solid"><label for="dock-solid">Solid</label><input type="radio" name="dock" id="dock-capsule" value="capsule"><label for="dock-capsule">Capsule</label><input type="radio" name="dock" id="dock-panel" value="panel"><label for="dock-panel">Panel</label><input type="radio" name="dock" id="dock-clear" value="clear"><label for="dock-clear">Icons only</label>
-        </div></fieldset>
-        <fieldset><legend>Icons</legend><div class="choices">
-          <input type="radio" name="tiles" id="tiles-tiles" value="tiles" checked><label for="tiles-tiles">Color tiles</label><input type="radio" name="tiles" id="tiles-circles" value="circles"><label for="tiles-circles">Color circles</label><input type="radio" name="tiles" id="tiles-mono" value="mono"><label for="tiles-mono">Monochrome</label><input type="radio" name="tiles" id="tiles-accent" value="accent"><label for="tiles-accent">Accent color</label>
-        </div></fieldset>
-        <fieldset><legend>Accent color</legend><div class="swatches">
-          <input type="radio" name="accent" id="accent-ember" value="ember" aria-label="Ember" checked><label for="accent-ember" title="Ember"></label><input type="radio" name="accent" id="accent-amber" value="amber" aria-label="Amber"><label for="accent-amber" title="Amber"></label><input type="radio" name="accent" id="accent-green" value="green" aria-label="Green"><label for="accent-green" title="Green"></label><input type="radio" name="accent" id="accent-teal" value="teal" aria-label="Teal"><label for="accent-teal" title="Teal"></label><input type="radio" name="accent" id="accent-blue" value="blue" aria-label="Blue"><label for="accent-blue" title="Blue"></label><input type="radio" name="accent" id="accent-violet" value="violet" aria-label="Violet"><label for="accent-violet" title="Violet"></label><input type="radio" name="accent" id="accent-rose" value="rose" aria-label="Rose"><label for="accent-rose" title="Rose"></label><input type="radio" name="accent" id="accent-graphite" value="graphite" aria-label="Graphite"><label for="accent-graphite" title="Graphite"></label>
-        </div></fieldset>
-        <fieldset><legend>Theme</legend><div class="choices">
-          <input type="radio" name="theme" id="theme-light" value="light"><label for="theme-light">Light</label><input type="radio" name="theme" id="theme-dark" value="dark"><label for="theme-dark">Dark</label><input type="radio" name="theme" id="theme-auto" value="auto" checked><label for="theme-auto">Like Windows</label>
-        </div></fieldset>
-      </form>
-    </div>
-  </section>
-
-  <section class="gallery" id="wallpapers" data-wallpapers>
-    <div class="glass">
-      <h2>16 wallpapers in 4K</h2>
-      <p class="lead">Choose one. Quayra can also change them every 30 minutes, hour, or day.</p>
+    <div class="menu" popover></div>
+    <form class="settings">
+      <fieldset id="wallpapers" data-wallpapers><legend>16 wallpapers in 4K</legend>
       <div class="thumbs">
         <button type="button" data-wall="above-the-clouds" aria-label="Above the clouds" title="Above the clouds"><img src="img/photo-above-the-clouds.webp" width="480" height="300" loading="lazy" alt=""></button>
         <button type="button" data-wall="blue-haze" aria-label="Blue haze" title="Blue haze"><img src="img/photo-blue-haze.webp" width="480" height="300" loading="lazy" alt=""></button>
@@ -143,8 +83,16 @@
         <button type="button" data-wall="teal-lake" aria-label="Teal lake" title="Teal lake"><img src="img/photo-teal-lake.webp" width="480" height="300" loading="lazy" alt=""></button>
         <button type="button" data-wall="treetops" aria-label="Treetops" title="Treetops"><img src="img/photo-treetops.webp" width="480" height="300" loading="lazy" alt=""></button>
       </div>
-      <details><summary>All photographers</summary>
-        <p>Fourteen photos are under CC0 and two are in the public domain. Neither asks for credit, but these people deserve it.</p>
+      </fieldset>
+      <fieldset><legend>Dock</legend><div class="choices"><input type="radio" name="style" id="style-floating" value="floating" checked><label for="style-floating">Floating</label><input type="radio" name="style" id="style-glass" value="glass"><label for="style-glass">Glass</label><input type="radio" name="style" id="style-solid" value="solid"><label for="style-solid">Solid</label><input type="radio" name="style" id="style-capsule" value="capsule"><label for="style-capsule">Capsule</label><input type="radio" name="style" id="style-panel" value="panel"><label for="style-panel">Panel</label><input type="radio" name="style" id="style-clear" value="clear"><label for="style-clear">Icons only</label></div></fieldset>
+      <fieldset><legend>Icons</legend><div class="choices"><input type="radio" name="icons" id="icons-original" value="original" checked><label for="icons-original">Original</label><input type="radio" name="icons" id="icons-tiles" value="tiles"><label for="icons-tiles">Tiles</label><input type="radio" name="icons" id="icons-circles" value="circles"><label for="icons-circles">Circles</label><input type="radio" name="icons" id="icons-glass" value="glass"><label for="icons-glass">Glass</label><input type="radio" name="icons" id="icons-mono" value="mono"><label for="icons-mono">Mono</label></div></fieldset>
+      <fieldset><legend>Accent</legend><div class="swatches">
+        <input type="radio" name="accent" id="accent-ember" value="ember" aria-label="Ember" checked><label for="accent-ember" title="Ember"></label><input type="radio" name="accent" id="accent-amber" value="amber" aria-label="Amber"><label for="accent-amber" title="Amber"></label><input type="radio" name="accent" id="accent-green" value="green" aria-label="Green"><label for="accent-green" title="Green"></label><input type="radio" name="accent" id="accent-teal" value="teal" aria-label="Teal"><label for="accent-teal" title="Teal"></label><input type="radio" name="accent" id="accent-blue" value="blue" aria-label="Blue"><label for="accent-blue" title="Blue"></label><input type="radio" name="accent" id="accent-violet" value="violet" aria-label="Violet"><label for="accent-violet" title="Violet"></label><input type="radio" name="accent" id="accent-rose" value="rose" aria-label="Rose"><label for="accent-rose" title="Rose"></label><input type="radio" name="accent" id="accent-graphite" value="graphite" aria-label="Graphite"><label for="accent-graphite" title="Graphite"></label>
+      </div></fieldset>
+      <input type="hidden" name="marks" value="dash"><input type="hidden" name="size" value="48"><input type="hidden" name="enlarged" value="72">
+    </form>
+    <details><summary>Who took the photos</summary>
+      <p>Fourteen photos are under CC0 and two are in the public domain. Neither asks for credit, but these people deserve it.</p>
         <ul>
           <li><a href="https://commons.wikimedia.org/wiki/File:Summer_above_the_clouds_(Unsplash).jpg">Above the clouds</a> by Liane Metzler</li>
           <li><a href="https://commons.wikimedia.org/wiki/File:Clouds_sea_(Unsplash).jpg">Blue haze</a> by Alexandre Godreau</li>
@@ -163,72 +111,185 @@
           <li><a href="https://commons.wikimedia.org/wiki/File:Three-pronged_lake_(Unsplash).jpg">Teal lake</a> by Greg Shield</li>
           <li><a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_forest_(Unsplash).jpg">Treetops</a> by Ozark Drones</li>
         </ul>
-      </details>
-    </div>
+    </details>
   </section>
 
-  <section class="wrap" id="privacy">
-    <h2>It works offline</h2>
-    <div class="columns">
-      <div>
-        <h3>Stays on your PC</h3>
-        <ul class="plain">
-          <li>The clipboard history, encrypted for your Windows account. Quayra skips what password managers mark as secret.</li>
-          <li>Screen time, with app names and durations for 30 days, and never window titles.</li>
-          <li>Prayer times. Your PC calculates them.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Goes online after you turn it on</h3>
-        <ul class="plain">
-          <li>The weather. It asks open-meteo.com, with your location rounded to about 11 km.</li>
-          <li>The agenda. It reads only the iCal address you enter.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap" id="license">
-    <div class="split">
-      <div>
-        <h2>Free to use, read, and change</h2>
-        <p class="lead">Quayra is written in Rust and under the <a href="https://github.com/mcilhm/quayra/blob/main/LICENSE">MIT license</a>. The interface is made with Slint, used under its royalty-free license. <a href="https://github.com/mcilhm/quayra/blob/main/THIRD-PARTY-LICENSES.txt">THIRD-PARTY-LICENSES.txt</a> names the other libraries.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/mcilhm/quayra/releases/latest">Download for Windows</a>
-          <a class="quiet" href="docs.html#install">How to install it</a>
+  <!-- Each block has the color of its tile in the menu, and in the program. The sizes follow the windows in them. -->
+  <div class="blocks">
+    <section class="block ember wide" id="search">
+      <div class="words">
+        <h2>Type what you want</h2>
+        <p>An app, an open window, a file, a calculation, or a command. This one works, so go ahead.</p>
+        <p><span class="keys"><kbd>Alt</kbd> <kbd>Space</kbd></span> opens it on your PC, and <span class="keys"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>V</kbd></span> shows everything you copied.</p>
+        <div class="choices" role="group" aria-label="Examples" data-examples>
+          <button type="button" data-try="ferry">ferry</button><button type="button" data-try="125 * 48">125 * 48</button><button type="button" data-try="left half">left half</button><button type="button" data-try="restart">restart</button>
         </div>
       </div>
-      <a class="badge" href="https://slint.dev"><picture><source srcset="img/MadeWithSlint-logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/MadeWithSlint-logo-light.svg" width="212" height="97" alt="Made with Slint"></picture></a>
+      <div class="demo launcher" data-launcher hidden>
+        <div class="window">
+          <input type="text" role="combobox" aria-expanded="true" aria-controls="launcher-results" aria-autocomplete="list" aria-label="Search in a working copy of the launcher" placeholder="Search apps, windows, files, or commands" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <ul id="launcher-results" role="listbox" aria-label="Results"></ul>
+          <p class="hints"><span>Run <kbd>Enter</kbd></span><span>Choose <kbd>↑</kbd> <kbd>↓</kbd></span><span>Clear <kbd>Esc</kbd></span></p>
+        </div>
+        <output></output>
+      </div>
+    </section>
+
+    <section class="block blue seven" id="start">
+      <div class="words">
+        <h2>Start shows all your apps</h2>
+        <p>Click the Windows logo, or give Quayra the Windows key. Your day and your folders are on the left, and the apps you open most are in the first row.</p>
+        <p><a href="docs.html#start">What is where in Start</a></p>
+      </div>
+      <picture><source srcset="img/start-light.webp" media="not all"><img class="screen" src="img/start-dark.webp" width="2000" height="1250" loading="lazy" alt="Start on the whole screen: a panel with the clock, weather, and folders, and a panel with a search field, favorites, and all apps."></picture>
+    </section>
+
+    <section class="block rose five">
+      <div class="words">
+        <h2>Old messages stay folded</h2>
+        <p>Notifications are grouped by app, with the newest on top.</p>
+      </div>
+      <picture><source srcset="img/notifications-light.webp" media="not all"><img class="window" src="img/notifications-dark.webp" width="736" height="728" loading="lazy" alt="Notifications from Quayra, Snipping Tool, and Clock, each with its newest message."></picture>
+    </section>
+
+    <section class="block teal five tall" id="bar">
+      <div class="words">
+        <h2>Look at the clock, see the day</h2>
+        <p>Weather, agenda, and prayer times by the method of Kemenag. In Ramadan, imsak comes first. Public holidays in Indonesia are red.</p>
+      </div>
+      <picture><source srcset="img/calendar-light.webp" media="not all"><img class="window" src="img/calendar-dark.webp" width="736" height="1294" loading="lazy" alt="The calendar for March 2027 with the date 26 Ramadan 1448, six lines of public holidays, imsak and five prayer times, and two agenda entries."></picture>
+    </section>
+
+    <section class="block violet seven aside">
+      <div class="words">
+        <h2>A volume for each app</h2>
+        <p>Quiet the browser and keep the music. Your speakers and headphones are on the same page.</p>
+        <p><a href="docs.html#top-bar">Every item of the bar</a></p>
+      </div>
+      <picture><source srcset="img/sound-light.webp" media="not all"><img class="window" src="img/sound-dark.webp" width="680" height="790" loading="lazy" alt="Speakers and headphones, and below them the volume of three apps."></picture>
+    </section>
+
+    <section class="block green seven aside">
+      <div class="words">
+        <h2>Park files on the bar</h2>
+        <p>The shelf keeps them until you drag them out again, in another app.</p>
+      </div>
+      <picture><source srcset="img/shelf-light.webp" media="not all"><img class="window" src="img/shelf-dark.webp" width="640" height="264" loading="lazy" alt="The shelf with two files."></picture>
+    </section>
+
+    <section class="block graphite wide" id="settings">
+      <div class="words">
+        <h2>Find any setting by name</h2>
+        <p>Type a word such as hotkey, and Quayra opens the page and marks the setting. While you drag a slider, the Dock at the top of the window follows.</p>
+        <p><a href="docs.html#appearance">What you can change</a></p>
+      </div>
+      <picture><source srcset="img/settings-light.webp" media="not all"><img class="screen" src="img/settings-dark.webp" width="1470" height="1080" loading="lazy" alt="Quayra settings on the Dock page: a preview of the Dock at the top, and the setting that was searched for is marked below it."></picture>
+    </section>
+  </div>
+
+  <section class="measures" id="benchmark">
+    <div class="intro">
+      <h2>Light on your PC</h2>
+      <p>Measured on 30 December 2026 on a laptop with a Ryzen 5 PRO 4650U, 16 GB of memory, and Windows 11. Size, memory, and processor are those of version 0.3.0, the speed is that of 0.2.0. You can repeat the <a href="https://github.com/mcilhm/quayra/blob/main/examples/bench.rs">speed test</a>.</p>
     </div>
+    <article class="measure size">
+      <h3>Installer</h3>
+      <p class="number"><b data-count>35</b> MB</p>
+      <!-- Each photo is as wide as its share of the file. -->
+      <div class="slices" aria-hidden="true"><span style="flex-grow:245;background-image:url(img/photo-above-the-clouds.webp)"></span><span style="flex-grow:74;background-image:url(img/photo-blue-haze.webp)"></span><span style="flex-grow:163;background-image:url(img/photo-cliff-sunset.webp)"></span><span style="flex-grow:163;background-image:url(img/photo-cosmic-cliffs.webp)"></span><span style="flex-grow:116;background-image:url(img/photo-crimson-hills.webp)"></span><span style="flex-grow:210;background-image:url(img/photo-forest-shore.webp)"></span><span style="flex-grow:217;background-image:url(img/photo-green-ridges.webp)"></span><span style="flex-grow:176;background-image:url(img/photo-half-dome.webp)"></span><span style="flex-grow:131;background-image:url(img/photo-lake-ridges.webp)"></span><span style="flex-grow:102;background-image:url(img/photo-matterhorn.webp)"></span><span style="flex-grow:413;background-image:url(img/photo-milky-way.webp)"></span><span style="flex-grow:228;background-image:url(img/photo-moraine-snow.webp)"></span><span style="flex-grow:124;background-image:url(img/photo-rose-dunes.webp)"></span><span style="flex-grow:217;background-image:url(img/photo-still-water.webp)"></span><span style="flex-grow:114;background-image:url(img/photo-teal-lake.webp)"></span><span style="flex-grow:225;background-image:url(img/photo-treetops.webp)"></span><span class="program" style="flex-grow:608">Quayra</span></div>
+      <p>The 16 wallpapers are 29 MB of it. Quayra itself is 6 MB, and 12 MB once it is installed.</p>
+    </article>
+    <article class="measure memory">
+      <h3>Memory</h3>
+      <p class="number"><b data-count>51</b> MB</p>
+      <svg class="squares" viewBox="0 0 320 100" aria-hidden="true"><defs><pattern id="squares" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="8" height="8" rx="2" fill="currentColor"/></pattern></defs><rect class="all" width="320" height="100" fill="url(#squares)"/><rect class="one" x="71" y="41" width="8" height="8" rx="2"/></svg>
+      <p>All squares together are 16 GB, and Quayra is the one in color. This was the highest of three readings, and 34 MB the lowest, with the Dock, the bar, the clipboard history, and the file search turned on.</p>
+    </article>
+    <article class="measure rest">
+      <h3>Processor, in the background</h3>
+      <p class="number"><b data-count>0.09</b> %</p>
+      <!-- One reading each second. -->
+      <svg class="pulse" viewBox="0 0 59 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34.1 1 39 2 39 3 39 4 39 5 39 6 39 7 39 8 39 9 39 10 39 11 34.1 12 21.9 13 36.5 14 31.6 15 39 16 36.5 17 39 18 39 19 34.1 20 39 21 39 22 39 23 39 24 39 25 39 26 39 27 39 28 36.5 29 39 30 34.1 31 36.5 32 39 33 39 34 39 35 39 36 39 37 39 38 39 39 39 40 39 41 39 42 39 43 16.8 44 19.2 45 39 46 39 47 34.1 48 34.1 49 39 50 39 51 39 52 39 53 39 54 39 55 39 56 39 57 39 58 39 59 39"/></svg>
+      <p>The average of the minute in the picture, on a PC in use. Its top edge is 2 % of the processor.</p>
+    </article>
+    <article class="measure speed">
+      <h3>From a key to the new list</h3>
+      <p class="number"><b data-count>8</b> ms</p>
+      <div class="frame" style="--share:47" aria-hidden="true"><span></span></div>
+      <p>For half of all keys it is less. The launcher searches 200 apps and 10,000 files in that time, and draws the list. The whole bar is 16.7 ms, one picture on a screen with 60 Hz.</p>
+    </article>
+    <article class="measure quiet-facts">
+      <h3>In the background</h3>
+      <dl>
+        <div><dt>2</dt><dd>processes. The second one brings the Windows taskbar back after a crash.</dd></div>
+        <div><dt>0</dt><dd>services and drivers</dd></div>
+        <div><dt>0</dt><dd>administrator rights, also for the installer</dd></div>
+      </dl>
+    </article>
   </section>
 
-  <section class="wrap" id="support">
-    <h2>Help keep it going</h2>
-    <p class="lead">Quayra is free and has no paid features. If you like using it, you can give something toward its development. Saweria takes payments in rupiah, with QRIS or an Indonesian e-wallet.</p>
-    <div class="actions">
-      <a class="button" href="https://saweria.co/mcilhm">Donate on Saweria</a>
+  <section class="offline" id="privacy">
+    <div>
+      <h2>It works offline</h2>
+      <p>Try it: turn off the internet, and see what is left.</p>
+      <label class="switch"><input type="checkbox" role="switch" checked><span></span>Internet</label>
     </div>
+    <ul>
+      <li><b>Clipboard history</b> Encrypted for your Windows account. Quayra skips what password managers mark as secret.</li>
+      <li><b>Prayer times and holidays</b> With the Islamic date, all from your PC.</li>
+      <li><b>Screen time</b> App names and durations for 30 days, and never window titles.</li>
+      <li class="needs-net"><b>Weather</b> <span>Off until you turn it on. It asks open-meteo.com, with your location rounded to about 11 km.</span><span>Stays as it was when you were last online.</span></li>
+      <li class="needs-net"><b>Agenda</b> <span>Off until you turn it on. It reads only the iCal address you enter.</span><span>Stays as it was when you were last online.</span></li>
+    </ul>
+  </section>
+
+  <section class="news" id="new">
+    <h2><span>0.3.0</span> What is new</h2>
+    <ol>
+      <li><b>A new settings window</b> Larger titles and more room. A click anywhere on a row turns its switch.</li>
+      <li><b>Find a setting</b> The search in the sidebar opens the right page and marks the setting there.</li>
+      <li><b>Previews that keep up</b> The Dock and the top bar stay in view, and follow a slider while you drag it.</li>
+    </ol>
+    <h3>From 0.2.0</h3>
+    <ol>
+      <li><b>Open windows in the search</b> Type a word from the title, and switch to it.</li>
+      <li><b>Counts on Dock icons</b> A red number for what arrived since you last used the app.</li>
+      <li><b>Files onto the Dock</b> Drop a file on an app, and it opens there.</li>
+      <li><b>A volume for each app</b> Below the speakers, in the quick controls.</li>
+      <li><b>Ramadan and reminders</b> The Islamic date, imsak, and a notification when a prayer begins.</li>
+      <li><b>Public holidays in Indonesia</b> The 18 holidays and 8 joint leave days of 2027, by name.</li>
+      <li><b>Power menu in Start</b> Sleep, restart, shut down, and sign out without leaving it.</li>
+      <li><b>Your pins move along</b> The Dock starts with what is pinned to the Windows taskbar.</li>
+    </ol>
+    <p><a href="https://github.com/mcilhm/quayra/blob/main/CHANGELOG.md">All changes and fixes</a></p>
+  </section>
+
+  <section class="block ember wide last" id="license">
+    <div class="words">
+      <h2>Free to use, read, and change</h2>
+      <p>Quayra is written in Rust and under the <a href="https://github.com/mcilhm/quayra/blob/main/LICENSE">MIT license</a>. The interface is made with Slint, used under its royalty-free license. <a href="https://github.com/mcilhm/quayra/blob/main/THIRD-PARTY-LICENSES.txt">THIRD-PARTY-LICENSES.txt</a> names the other libraries.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/mcilhm/quayra/releases/latest">Download for Windows</a>
+        <a class="quiet" href="docs.html#install">How to install it</a>
+      </div>
+    </div>
+    <a class="badge" href="https://slint.dev"><img src="img/MadeWithSlint-logo-dark.svg" width="212" height="97" loading="lazy" alt="Made with Slint"></a>
+  </section>
+
+  <section class="support" id="support">
+    <h2>Help keep it going</h2>
+    <p>Quayra is free and has no paid features. If you like using it, you can give something toward its development. Saweria takes payments in rupiah, with QRIS or an Indonesian e-wallet. <a href="https://saweria.co/mcilhm">Donate on Saweria</a></p>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>The pictures show the real interface with sample data. Windows and the app icons belong to Microsoft. Quayra is not connected with Microsoft.</p>
+<footer class="foot">
+  <p>The pictures show the real interface with sample data. Windows and the app icons belong to Microsoft. Quayra is not connected with Microsoft.</p>
+  <nav aria-label="More">
     <a href="docs.html">Documentation</a>
-    <a href="https://github.com/mcilhm/quayra/issues">Report a problem</a>
     <a href="https://github.com/mcilhm/quayra">Source code</a>
+    <a href="https://github.com/mcilhm/quayra/issues">Report a problem</a>
     <a href="https://saweria.co/mcilhm">Donate</a>
-  </div>
+  </nav>
 </footer>
-
-<nav class="site-dock" aria-label="On this page">
-  <a href="#start" style="--top:#4c8df6;--bottom:#1f63d9"><span class="tip">Start</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h4v4H5zm5 0h4v4h-4zm5 0h4v4h-4zM5 10h4v4H5zm5 0h4v4h-4zm5 0h4v4h-4zM5 15h4v4H5zm5 0h4v4h-4zm5 0h4v4h-4z"/></svg></a>
-  <a href="#search" style="--top:#f0703c;--bottom:#c9441a"><span class="tip">Search</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M10.500 4a6.500 6.500 0 1 0 3.900 11.700l4 4 1.800-1.800-4-4A6.500 6.500 0 0 0 10.500 4m0 2.500a4 4 0 1 1 0 8 4 4 0 0 1 0-8"/></svg></a>
-  <a href="#bar" style="--top:#1aa0a4;--bottom:#0b7478"><span class="tip">Top bar</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 5h16v14H4zm2 5v7h12v-7z"/></svg></a>
-  <a href="#look" style="--top:#9678f2;--bottom:#6a45d6"><span class="tip">Look</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 4a8 8 0 1 0 0 16zm1.500.2v15.600a8 8 0 0 0 0-15.600m1.500 3.100a5.500 5.500 0 0 1 0 9.400z"/></svg></a>
-  <a href="#wallpapers" style="--top:#ee5f93;--bottom:#c62c64"><span class="tip">Wallpapers</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 5h16v14H4zm2 11.500h12l-4-6-3 4-1.500-2zM8.500 7.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3"/></svg></a>
-  <a class="behind-line" href="docs.html" style="--top:#cc860f;--bottom:#966200"><span class="tip">Documentation</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 4h12v16H6zm2.500 3.500v1.500h7V7.500zm0 3.700v1.500h7v-1.500zm0 3.700v1.500h4.500v-1.500z"/></svg></a>
-  <a href="https://github.com/mcilhm/quayra/releases/latest" style="--top:#3da356;--bottom:#1e7e38"><span class="tip">Download</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.750 4h2.500v7.500h3.500L12 16.500 7.250 11.500h3.500zM5 17.500h14V20H5z"/></svg></a>
-</nav>
 </body>
 </html>

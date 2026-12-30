@@ -5,49 +5,71 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quayra documentation</title>
 <meta name="description" content="How to install, use, and configure Quayra, the Dock, top bar, Start, and launcher for Windows.">
-<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml">
+<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+<link rel="icon" href="img/quayra-icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#000000">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark";</script>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="site.js"></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 
-<header class="topbar">
-  <a class="brand" href="./">
-    <picture><source srcset="img/quayra-icon-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/quayra-icon-light.svg" width="28" height="28" alt=""></picture>
-    Quayra
-  </a>
-  <nav aria-label="Main">
-    <a href="docs.html" aria-current="page">Documentation</a>
-    <a href="https://github.com/mcilhm/quayra">Source code</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="78 110 356 292" aria-hidden="true"><path d="M158 126h14v38l-26 22q-10 10-10 30v52q0 20 10 30l26 22v38h-70V182a56 56 0 0 1 56-56M354 126h-14v38l26 22q10 10 10 30v52q0 20-10 30l-26 22v38h70V182a56 56 0 0 0-56-56M164 230h184v24H164zM86 372h340v18H86z" fill="currentColor"/><path d="M340 140l26 22v24l-26-22z" fill="var(--accent)"/></svg><span>Quayra</span></a>
+  <nav class="unfolds" aria-label="Main" data-menu>
+    <a href="./#search">Features</a><a href="docs.html" aria-current="page">Documentation</a><a href="./#new">What’s new</a>
   </nav>
-  <time hidden></time>
+  <div class="tools">
+    <button type="button" class="find" data-find aria-label="Search the documentation" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 13l4.500 4.500M14.500 8.500a6 6 0 1 1-12 0 6 6 0 0 1 12 0z"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button type="button" class="icon-button" data-theme-button hidden></button>
+    <a class="icon-button wide-only" href="https://github.com/mcilhm/quayra" aria-label="Source code on GitHub" title="Source code"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 5.500L2 10l4.500 4.500M13.500 5.500L18 10l-4.500 4.500"/></svg></a>
+    <a class="get wide-only" href="https://github.com/mcilhm/quayra/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.500M5.800 8.500L10 12.700l4.200-4.200M4 16.500h12"/></svg>Download</a>
+  </div>
 </header>
 
-<div class="wrap docs">
+<main id="content">
+<div class="cover block blue">
+  <h1>Documentation</h1>
+  <p class="lead">Try the Dock, Start, the launcher, and the top bar in the browser, and look up the rest.</p>
+  <button type="button" class="ask" data-find hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 13l5 5M14.500 8.500a6 6 0 1 1-12 0 6 6 0 0 1 12 0z"/></svg>Search, for example hot corners <kbd>/</kbd></button>
+  <p class="choices"><a href="#install">Install</a><a href="#launcher">Shortcuts</a><a href="#configuration">Configuration file</a><a href="#problems">Problems</a></p>
+</div>
+
+<div class="docs">
 <nav aria-label="On this page">
-  <ul>
-    <li><a href="#install">Install</a></li>
-    <li><a href="#dock">Dock</a></li>
-    <li><a href="#start">Start</a></li>
-    <li><a href="#launcher">Launcher</a></li>
-    <li><a href="#top-bar">Top bar</a></li>
-    <li><a href="#calendar">Calendar</a></li>
-    <li><a href="#appearance">Appearance</a></li>
-    <li><a href="#hot-corners">Hot corners</a></li>
-    <li><a href="#keyboard">Keyboard</a></li>
-    <li><a href="#configuration">Configuration file</a></li>
-    <li><a href="#privacy">Privacy</a></li>
-    <li><a href="#problems">Problems</a></li>
-    <li><a href="#build">Build it yourself</a></li>
-    <li><a href="#credits">Licenses and credits</a></li>
-  </ul>
+  <div>
+    <strong>Use it</strong>
+    <ul>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#dock">Dock</a></li>
+      <li><a href="#start">Start</a></li>
+      <li><a href="#launcher">Launcher</a></li>
+      <li><a href="#top-bar">Top bar</a></li>
+      <li><a href="#calendar">Calendar</a></li>
+    </ul>
+  </div>
+  <div>
+    <strong>Set it up</strong>
+    <ul>
+      <li><a href="#appearance">Appearance</a></li>
+      <li><a href="#hot-corners">Hot corners</a></li>
+      <li><a href="#keyboard">Keyboard</a></li>
+      <li><a href="#configuration">Configuration file</a></li>
+    </ul>
+  </div>
+  <div>
+    <strong>Look it up</strong>
+    <ul>
+      <li><a href="#privacy">Privacy</a></li>
+      <li><a href="#problems">Problems</a></li>
+      <li><a href="#build">Build it yourself</a></li>
+      <li><a href="#credits">Licenses and credits</a></li>
+    </ul>
+  </div>
 </nav>
 
-<main id="content">
 <article>
-<h1>Documentation</h1>
-
 <section id="install">
 <h2>Install</h2>
 <p>You need Windows 10 (1809 or newer) or Windows 11, 64-bit.</p>
@@ -62,8 +84,12 @@
 
 <section id="dock">
 <h2>Dock</h2>
-<p>This is a working copy of the Dock. Move the pointer over it, click an icon twice, right-click it, and drag a pin next to another one or onto it.</p>
+<p>This is a working copy of the Dock. Move the pointer over it, click an icon twice, right-click it, and drag a pin next to another one or onto it. You can also drop these two files on an app.</p>
 <div class="demo" data-dock hidden>
+  <div class="files" role="group" aria-label="Files to drop on an app">
+    <button type="button" class="file" data-file="0">Beach.jpg</button>
+    <button type="button" class="file" data-file="1">Holiday plan.txt</button>
+  </div>
   <div class="dock-stage"><div class="strip"></div><div class="places" role="group" aria-label="Dock, a working copy"></div></div>
   <div class="menu" popover></div>
   <output></output>
@@ -87,7 +113,7 @@
     <tr><td>Right-click</td><td>Choose a window, open a new one, pin or unpin, close</td></tr>
     <tr><td>Drag a pin</td><td>Changes the order</td></tr>
     <tr><td>Drag a pin onto another</td><td>Puts both in a folder. You can rename the folder in <code>config.toml</code></td></tr>
-    <tr><td>Drop files on an app</td><td>Opens them in that app</td></tr>
+    <tr><td>Drop files on an app</td><td>Opens them in that app. Folders in the Dock, Downloads, and the Recycle Bin ignore files</td></tr>
   </tbody>
 </table></div>
 <p>On the first start, the Dock takes over the apps that are pinned to the Windows taskbar.</p>
@@ -99,7 +125,7 @@
 <h2>Start</h2>
 <p>The Windows logo in the Dock opens Start on the whole screen, over a blurred copy of your wallpaper. Choose a part to see what it does.</p>
 <div class="demo explorer" data-explorer>
-  <div class="stage" data-size="1440 900"><picture><source srcset="img/start-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/start-light.webp" width="2000" height="1250" alt="Start with a narrow panel on the left and a wide one on the right"></picture></div>
+  <div class="stage" data-size="1440 900"><picture><source srcset="img/start-light.webp" media="not all"><img src="img/start-dark.webp" width="2000" height="1250" alt="Start with a narrow panel on the left and a wide one on the right"></picture></div>
   <dl>
     <div data-spot="412 84 944 58"><dt>Search</dt><dd>Just start typing, you do not have to click here first. Start then searches like the launcher.</dd></div>
     <div data-spot="412 158 944 140"><dt>Favorites</dt><dd>The apps you open most, followed by the ones in the Dock.</dd></div>
@@ -107,7 +133,7 @@
     <div data-spot="842 790 72 42"><dt>Pages</dt><dd>The mouse wheel, <kbd>Page Up</kbd>, and <kbd>Page Down</kbd> turn the page.</dd></div>
     <div data-spot="70 72 300 212"><dt>The day</dt><dd>The time, the weather, the next prayer, and the next event. The weather and the agenda appear once you turn them on.</dd></div>
     <div data-spot="70 312 300 300"><dt>Folders</dt><dd>Your folders, This PC, and Windows settings. <kbd>Tab</kbd> goes there from the search.</dd></div>
-    <div data-spot="70 770 300 62"><dt>Buttons</dt><dd>Quayra settings on the left, lock and the power options on the right. Sleep, restart, shut down, and sign out each need a second click to confirm.</dd></div>
+    <div data-spot="70 770 300 62" data-panel="power" data-at="155 623 200 148" data-alt="The power menu with Sleep, Restart, Shut down, and Sign out"><dt>Buttons</dt><dd>Quayra settings on the left, lock and the power options on the right. Sleep, restart, shut down, and sign out each need a second click to confirm.</dd></div>
   </dl>
 </div>
 <p><kbd>Esc</kbd> or a click next to the panels closes Start. To open the small search window instead, turn off <b>Open Start on the whole screen</b> on the Start and search page.</p>
@@ -121,10 +147,10 @@
 <p>Type the name of an app, an open window, or a file, a calculation, or a command. Apps you use often move up. This copy knows all commands of Quayra and some apps of Windows, so it also shows you what to ask for.</p>
 <div class="demo launcher" data-launcher hidden>
   <div class="choices" role="group" aria-label="Examples">
-    <button type="button" data-try="ca">ca</button><button type="button" data-try="125 * 48">125 * 48</button><button type="button" data-try="left half">left half</button><button type="button" data-try="restart">restart</button><button type="button" data-try="gh slint">gh slint</button><button type="button" data-try="wifi">wifi</button>
+    <button type="button" data-try="ca">ca</button><button type="button" data-try="ferry">ferry</button><button type="button" data-try="125 * 48">125 * 48</button><button type="button" data-try="left half">left half</button><button type="button" data-try="restart">restart</button><button type="button" data-try="gh slint">gh slint</button><button type="button" data-try="wifi">wifi</button>
   </div>
   <div class="window">
-    <input type="text" role="combobox" aria-expanded="true" aria-controls="launcher-results" aria-autocomplete="list" aria-label="Search in a working copy of the launcher" placeholder="Search apps, files, or commands" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <input type="text" role="combobox" aria-expanded="true" aria-controls="launcher-results" aria-autocomplete="list" aria-label="Search in a working copy of the launcher" placeholder="Search apps, windows, files, or commands" autocomplete="off" autocapitalize="off" spellcheck="false">
     <ul id="launcher-results" role="listbox" aria-label="Results"></ul>
     <p class="hints"><span>Run <kbd>Enter</kbd></span><span>Choose <kbd>↑</kbd> <kbd>↓</kbd></span><span>Clear <kbd>Esc</kbd></span></p>
   </div>
@@ -148,19 +174,19 @@
 <h2>Top bar</h2>
 <p>Choose an item to see what it opens. On a wide screen you can also click it in the picture, as in the real bar.</p>
 <div class="demo explorer" data-explorer>
-  <div class="stage" data-size="1040 640"><picture><source srcset="img/stage-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/stage-light.webp" width="1560" height="960" alt="A desktop with the top bar and the Dock"></picture></div>
+  <div class="stage" data-size="1040 720"><picture><source srcset="img/stage-light.webp" media="not all"><img src="img/stage-dark.webp" width="1560" height="1080" alt="A desktop with the top bar and the Dock"></picture></div>
   <dl>
-    <div data-spot="719 2 112 28" data-panel="controls" data-at="605.5 40 340 453" data-alt="The quick controls"><dt>Quick controls</dt><dd>Wi-Fi, Bluetooth, dark mode, a screenshot, volume, brightness, and the song that is playing. Below are the load of the CPU, memory, and network, and the battery of Bluetooth devices. The round symbols turn Wi-Fi and Bluetooth on and off.</dd></div>
-    <div data-spot="719 2 112 28" data-panel="wifi" data-at="605.5 40 340 251" data-inside="617.5 52 151 56" data-alt="A list of three Wi-Fi networks"><dt>Wi-Fi</dt><dd>Click <b>Wi-Fi</b> in the quick controls for the networks nearby. Click a saved one to connect. For a new one, the list of Windows opens and asks for the password. Windows 11 only shows networks to apps while location access is on.</dd></div>
-    <div data-spot="719 2 112 28" data-panel="bluetooth" data-at="605.5 40 340 203" data-inside="782.5 52 151 56" data-alt="A list of two Bluetooth devices"><dt>Bluetooth</dt><dd>Paired devices, whether they are connected, and their battery. Connect and pair them in Bluetooth settings.</dd></div>
-    <div data-spot="719 2 112 28" data-panel="sound" data-at="605.5 40 340 203" data-inside="891 183 38 38" data-alt="A list of speakers and headphones"><dt>Sound</dt><dd>The arrow next to the volume opens your speakers and headphones. Click one to use it. Below them is the volume of each app that plays sound.</dd></div>
-    <div data-spot="919 2 116 28" data-also="831 2 56 28" data-panel="calendar" data-at="664 40 368 491" data-alt="The calendar with prayer times and agenda"><dt>Calendar</dt><dd>The weather and the clock both open it. It shows the month, the prayer times, and your agenda.</dd></div>
-    <div data-spot="887 2 32 28" data-panel="notifications" data-at="664 40 368 364" data-alt="Notifications of three apps"><dt>Notifications</dt><dd>Grouped by app. Older ones are folded away under the newest. A dot on the bell means that something arrived since you last looked.</dd></div>
-    <div data-spot="457 2 124 28" data-panel="calendar" data-at="336 40 368 491" data-alt="The calendar below the center of the bar"><dt>Center</dt><dd>The song that is playing, or a prayer or event in the next 20 minutes. A click opens the controls of the song or the calendar. Otherwise the center is empty.</dd></div>
-    <div data-spot="579 2 44 28" data-panel="shelf" data-at="441.5 40 320 132" data-alt="The shelf with two files"><dt>Shelf</dt><dd>Drag a file onto the bar to park it, and drag it out to use it. The shelf remembers where files are. It does not copy or move them, and it is empty again after you quit Quayra.</dd></div>
-    <div data-spot="623 2 32 28" data-panel="search" data-at="170 44 700 516" data-alt="The launcher"><dt>Search</dt><dd>Opens the launcher.</dd></div>
-    <div data-spot="655 2 32 28"><dt>Task View</dt><dd>Shows all windows and virtual desktops of Windows.</dd></div>
-    <div data-spot="687 2 32 28" data-panel="tray" data-at="564 40 280 90" data-alt="Four tray icons"><dt>Tray icons</dt><dd>The icons of all apps in the background, with click, double click, and right click. When Quayra starts, it asks running apps to send their icons again. Some ignore this. Their icons appear after you restart those apps, or if Quayra starts before them.</dd></div>
+    <div data-spot="731 2 112 28" data-panel="controls" data-at="617.5 40 340 453" data-alt="The quick controls"><dt>Quick controls</dt><dd>Wi-Fi, Bluetooth, dark mode, a screenshot, volume, brightness, and the song that is playing. Below are the load of the CPU, memory, and network, and the battery of Bluetooth devices. The round symbols turn Wi-Fi and Bluetooth on and off.</dd></div>
+    <div data-spot="731 2 112 28" data-panel="wifi" data-at="617.5 40 340 251" data-inside="629.5 52 151 56" data-alt="A list of three Wi-Fi networks"><dt>Wi-Fi</dt><dd>Click <b>Wi-Fi</b> in the quick controls for the networks nearby. Click a saved one to connect. For a new one, the list of Windows opens and asks for the password. Windows 11 only shows networks to apps while location access is on.</dd></div>
+    <div data-spot="731 2 112 28" data-panel="bluetooth" data-at="617.5 40 340 203" data-inside="794.5 52 151 56" data-alt="A list of two Bluetooth devices"><dt>Bluetooth</dt><dd>Paired devices, whether they are connected, and their battery. Connect and pair them in Bluetooth settings.</dd></div>
+    <div data-spot="731 2 112 28" data-panel="sound" data-at="617.5 40 340 395" data-inside="903 183 38 38" data-alt="Speakers and headphones, and the volume of three apps"><dt>Sound</dt><dd>The arrow next to the volume opens your speakers and headphones. Click one to use it. Below them is the volume of each app that plays sound.</dd></div>
+    <div data-spot="931 2 104 28" data-also="843 2 56 28" data-panel="calendar" data-at="664 40 368 647" data-alt="The calendar with holidays, prayer times, and agenda"><dt>Calendar</dt><dd>The weather and the clock both open it. It shows the month, the prayer times, and your agenda. The part about the <a href="#calendar">calendar</a> explains its options.</dd></div>
+    <div data-spot="899 2 32 28" data-panel="notifications" data-at="664 40 368 364" data-alt="Notifications of three apps"><dt>Notifications</dt><dd>Grouped by app. Older ones are folded away under the newest. A dot on the bell means that something arrived since you last looked.</dd></div>
+    <div data-spot="457 2 126 28" data-panel="calendar" data-at="336 40 368 647" data-alt="The calendar below the center of the bar"><dt>Center</dt><dd>The song that is playing, or a prayer or event in the next 20 minutes. A click opens the controls of the song or the calendar. Otherwise the center is empty.</dd></div>
+    <div data-spot="591 2 44 28" data-panel="shelf" data-at="453.5 40 320 132" data-alt="The shelf with two files"><dt>Shelf</dt><dd>Drag a file onto the bar to park it, and drag it out to use it. The shelf remembers where files are. It does not copy or move them, and it is empty again after you quit Quayra.</dd></div>
+    <div data-spot="635 2 32 28" data-panel="search" data-at="170 44 700 516" data-alt="The launcher"><dt>Search</dt><dd>Opens the launcher.</dd></div>
+    <div data-spot="667 2 32 28"><dt>Task View</dt><dd>Shows all windows and virtual desktops of Windows.</dd></div>
+    <div data-spot="699 2 32 28" data-panel="tray" data-at="576 40 280 90" data-alt="Four tray icons"><dt>Tray icons</dt><dd>The icons of all apps in the background, with click, double click, and right click. When Quayra starts, it asks running apps to send their icons again. Some ignore this. Their icons appear after you restart those apps, or if Quayra starts before them.</dd></div>
     <div data-spot="5 2 38 28" data-panel="system" data-at="8 40 264 408" data-alt="The system menu"><dt>System menu</dt><dd>The icon of the active app opens it: settings, Task Manager, lock, sleep, restart, shut down, and sign out. Everything that interrupts your work needs a second click.</dd></div>
   </dl>
 </div>
@@ -184,6 +210,12 @@
 
 <section id="appearance">
 <h2>Appearance</h2>
+<p>Quayra has a light and a dark look, and can follow the one of Windows. Drag the line to compare them.</p>
+<div class="demo compare">
+  <img src="img/desktop-light.webp" width="2000" height="1250" loading="lazy" alt="A desktop with Quayra in the light look: the top bar, the quick controls, and the Dock">
+  <img src="img/desktop-dark.webp" width="2000" height="1250" loading="lazy" alt="The same desktop in the dark look">
+  <input type="range" min="0" max="100" value="50" aria-label="How much of the dark look to show" data-compare>
+</div>
 <div class="table" tabindex="0" role="region" aria-label="Pages of Quayra settings"><table>
   <thead><tr><th scope="col">Page</th><th scope="col">Choices</th></tr></thead>
   <tbody>
@@ -193,6 +225,8 @@
     <tr><td>Top bar</td><td>Full width, Glass, Solid, Floating, or Islands; six icon styles; its height; the clock</td></tr>
   </tbody>
 </table></div>
+<p>The search in the sidebar of Quayra settings finds a setting by its name or by a word for it, such as <code>dark</code> or <code>hotkey</code>. It opens the page and marks the setting.</p>
+<p><picture><source srcset="img/settings-light.webp" media="not all"><img class="screen" src="img/settings-dark.webp" width="1470" height="1080" loading="lazy" alt="Quayra settings on the Dock page: a preview of the Dock at the top, and a marked setting below it"></picture></p>
 <p>The icon styles are Original, Color tiles, Color circles, Glass, Monochrome, and Accent color. A color tile takes a color that suits its icon. The Dock and the top bar each have their own style, and Start follows the Dock. Try them in the <a href="#dock">Dock</a> above.</p>
 <p>Windows 11 keeps a wallpaper for each virtual desktop. A photo you choose in Quayra appears on the others as soon as you go there. If you then choose another one for a desktop in Windows settings, it stays.</p>
 <p>Put your own pictures into the same folder with <b>Open folder</b> on the Wallpaper page.</p>
@@ -287,20 +321,20 @@ cd quayra
   <li>The wallpapers are under CC0 or in the public domain. The <a href="./#wallpapers">photographers</a> are on the start page, below the pictures.</li>
   <li>Weather data comes from <a href="https://open-meteo.com">Open-Meteo.com</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
 </ul>
-<a class="badge" href="https://slint.dev"><picture><source srcset="img/MadeWithSlint-logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="img/MadeWithSlint-logo-light.svg" width="212" height="97" alt="Made with Slint"></picture></a>
+<p><a class="badge" href="https://slint.dev"><picture><source srcset="img/MadeWithSlint-logo-light.svg" media="not all"><img src="img/MadeWithSlint-logo-dark.svg" width="212" height="97" alt="Made with Slint"></picture></a></p>
 </section>
 </article>
-</main>
 </div>
+</main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>The demos show the real interface with sample data. Windows and the app icons belong to Microsoft. Quayra is not connected with Microsoft.</p>
+<footer class="foot">
+  <p>The demos show the real interface with sample data. Windows and the app icons belong to Microsoft. Quayra is not connected with Microsoft.</p>
+  <nav aria-label="More">
     <a href="./">Start page</a>
     <a href="https://github.com/mcilhm/quayra/issues">Report a problem</a>
     <a href="https://github.com/mcilhm/quayra">Source code</a>
     <a href="https://saweria.co/mcilhm">Donate</a>
-  </div>
+  </nav>
 </footer>
 </body>
 </html>

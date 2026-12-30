@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found, Quayra</title>
+<meta name="robots" content="noindex">
+<base href="/">
+<link rel="icon" href="img/quayra-icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+<link rel="icon" href="img/quayra-icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#000000">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark";</script>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="78 110 356 292" aria-hidden="true"><path d="M158 126h14v38l-26 22q-10 10-10 30v52q0 20 10 30l26 22v38h-70V182a56 56 0 0 1 56-56M354 126h-14v38l26 22q10 10 10 30v52q0 20-10 30l-26 22v38h70V182a56 56 0 0 0-56-56M164 230h184v24H164zM86 372h340v18H86z" fill="currentColor"/><path d="M340 140l26 22v24l-26-22z" fill="var(--accent)"/></svg><span>Quayra</span></a>
+  <nav class="unfolds" aria-label="Main" data-menu>
+    <a href="./#search">Features</a><a href="docs.html">Documentation</a><a href="./#new">What’s new</a>
+  </nav>
+  <div class="tools">
+    <button type="button" class="find" data-find aria-label="Search the documentation" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 13l4.500 4.500M14.500 8.500a6 6 0 1 1-12 0 6 6 0 0 1 12 0z"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button type="button" class="icon-button" data-theme-button hidden></button>
+    <a class="icon-button wide-only" href="https://github.com/mcilhm/quayra" aria-label="Source code on GitHub" title="Source code"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.500 5.500L2 10l4.500 4.500M13.500 5.500L18 10l-4.500 4.500"/></svg></a>
+    <a class="get wide-only" href="https://github.com/mcilhm/quayra/releases/latest"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9.500M5.800 8.500L10 12.700l4.200-4.200M4 16.500h12"/></svg>Download</a>
+  </div>
+</header>
+<main class="cover block blue">
+  <h1>This page does not exist</h1>
+  <p class="lead">The address may have changed. The search finds everything in the documentation.</p>
+  <div class="actions"><a class="button" href="./">Go to the start page</a><a class="quiet" href="docs.html">Documentation</a></div>
+</main>
+</body>
+</html>
