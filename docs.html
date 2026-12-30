@@ -32,6 +32,7 @@
     <li><a href="#start">Start</a></li>
     <li><a href="#launcher">Launcher</a></li>
     <li><a href="#top-bar">Top bar</a></li>
+    <li><a href="#calendar">Calendar</a></li>
     <li><a href="#appearance">Appearance</a></li>
     <li><a href="#hot-corners">Hot corners</a></li>
     <li><a href="#keyboard">Keyboard</a></li>
@@ -86,8 +87,11 @@
     <tr><td>Right-click</td><td>Choose a window, open a new one, pin or unpin, close</td></tr>
     <tr><td>Drag a pin</td><td>Changes the order</td></tr>
     <tr><td>Drag a pin onto another</td><td>Puts both in a folder. You can rename the folder in <code>config.toml</code></td></tr>
+    <tr><td>Drop files on an app</td><td>Opens them in that app</td></tr>
   </tbody>
 </table></div>
+<p>On the first start, the Dock takes over the apps that are pinned to the Windows taskbar.</p>
+<p>A red number on an icon counts the notifications since you last used the app. A red dot means that one of its windows asks for attention.</p>
 <p>Quayra settings and Quit are in the menu of the Windows logo.</p>
 </section>
 
@@ -103,7 +107,7 @@
     <div data-spot="842 790 72 42"><dt>Pages</dt><dd>The mouse wheel, <kbd>Page Up</kbd>, and <kbd>Page Down</kbd> turn the page.</dd></div>
     <div data-spot="70 72 300 212"><dt>The day</dt><dd>The time, the weather, the next prayer, and the next event. The weather and the agenda appear once you turn them on.</dd></div>
     <div data-spot="70 312 300 300"><dt>Folders</dt><dd>Your folders, This PC, and Windows settings. <kbd>Tab</kbd> goes there from the search.</dd></div>
-    <div data-spot="70 770 300 62"><dt>Buttons</dt><dd>Quayra settings on the left, lock and the power options on the right.</dd></div>
+    <div data-spot="70 770 300 62"><dt>Buttons</dt><dd>Quayra settings on the left, lock and the power options on the right. Sleep, restart, shut down, and sign out each need a second click to confirm.</dd></div>
   </dl>
 </div>
 <p><kbd>Esc</kbd> or a click next to the panels closes Start. To open the small search window instead, turn off <b>Open Start on the whole screen</b> on the Start and search page.</p>
@@ -114,7 +118,7 @@
 
 <section id="launcher">
 <h2>Launcher</h2>
-<p>Type the name of an app or file, a calculation, or a command. Apps you use often move up. This copy knows all commands of Quayra and some apps of Windows, so it also shows you what to ask for.</p>
+<p>Type the name of an app, an open window, or a file, a calculation, or a command. Apps you use often move up. This copy knows all commands of Quayra and some apps of Windows, so it also shows you what to ask for.</p>
 <div class="demo launcher" data-launcher hidden>
   <div class="choices" role="group" aria-label="Examples">
     <button type="button" data-try="ca">ca</button><button type="button" data-try="125 * 48">125 * 48</button><button type="button" data-try="left half">left half</button><button type="button" data-try="restart">restart</button><button type="button" data-try="gh slint">gh slint</button><button type="button" data-try="wifi">wifi</button>
@@ -149,7 +153,7 @@
     <div data-spot="719 2 112 28" data-panel="controls" data-at="605.5 40 340 453" data-alt="The quick controls"><dt>Quick controls</dt><dd>Wi-Fi, Bluetooth, dark mode, a screenshot, volume, brightness, and the song that is playing. Below are the load of the CPU, memory, and network, and the battery of Bluetooth devices. The round symbols turn Wi-Fi and Bluetooth on and off.</dd></div>
     <div data-spot="719 2 112 28" data-panel="wifi" data-at="605.5 40 340 251" data-inside="617.5 52 151 56" data-alt="A list of three Wi-Fi networks"><dt>Wi-Fi</dt><dd>Click <b>Wi-Fi</b> in the quick controls for the networks nearby. Click a saved one to connect. For a new one, the list of Windows opens and asks for the password. Windows 11 only shows networks to apps while location access is on.</dd></div>
     <div data-spot="719 2 112 28" data-panel="bluetooth" data-at="605.5 40 340 203" data-inside="782.5 52 151 56" data-alt="A list of two Bluetooth devices"><dt>Bluetooth</dt><dd>Paired devices, whether they are connected, and their battery. Connect and pair them in Bluetooth settings.</dd></div>
-    <div data-spot="719 2 112 28" data-panel="sound" data-at="605.5 40 340 203" data-inside="891 183 38 38" data-alt="A list of speakers and headphones"><dt>Sound output</dt><dd>The arrow next to the volume opens your speakers and headphones. Click one to use it.</dd></div>
+    <div data-spot="719 2 112 28" data-panel="sound" data-at="605.5 40 340 203" data-inside="891 183 38 38" data-alt="A list of speakers and headphones"><dt>Sound</dt><dd>The arrow next to the volume opens your speakers and headphones. Click one to use it. Below them is the volume of each app that plays sound.</dd></div>
     <div data-spot="919 2 116 28" data-also="831 2 56 28" data-panel="calendar" data-at="664 40 368 491" data-alt="The calendar with prayer times and agenda"><dt>Calendar</dt><dd>The weather and the clock both open it. It shows the month, the prayer times, and your agenda.</dd></div>
     <div data-spot="887 2 32 28" data-panel="notifications" data-at="664 40 368 364" data-alt="Notifications of three apps"><dt>Notifications</dt><dd>Grouped by app. Older ones are folded away under the newest. A dot on the bell means that something arrived since you last looked.</dd></div>
     <div data-spot="457 2 124 28" data-panel="calendar" data-at="336 40 368 491" data-alt="The calendar below the center of the bar"><dt>Center</dt><dd>The song that is playing, or a prayer or event in the next 20 minutes. A click opens the controls of the song or the calendar. Otherwise the center is empty.</dd></div>
@@ -162,6 +166,20 @@
 </div>
 <p>A microphone or camera icon appears while an app uses one. The keyboard language appears if you have more than one. Choose the place of each item in Quayra settings, on the Top bar page.</p>
 <p>To give windows the whole height of the screen, turn on <b>Hide the top bar when a window covers it</b> on the same page. The bar comes back when the pointer rests at the top edge.</p>
+</section>
+
+<section id="calendar">
+<h2>Calendar and prayer times</h2>
+<p>Turn these on in Quayra settings, on the Calendar page. All of them work without the internet.</p>
+<div class="table" tabindex="0" role="region" aria-label="Options of the calendar"><table>
+  <thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Prayer times</td><td>Shows the times for your city and the Islamic date. In Ramadan, imsak comes first</td></tr>
+    <tr><td>Remind me of each prayer</td><td>Sends a notification when a prayer begins, and at imsak in Ramadan. <b>Do not disturb</b> in Windows silences it</td></tr>
+    <tr><td>Public holidays in Indonesia</td><td>Marks holidays, joint leave days, and Sundays in red, and names them below the month</td></tr>
+  </tbody>
+</table></div>
+<p>The holidays and the Islamic calendar are those of the Indonesian government for 2027. Later years come with an update of Quayra. The government confirms Ramadan, Eid al-Fitr, and Eid al-Adha only shortly before. If it chooses another day, set <code>hijri_shift</code> in the <code>[calendar]</code> part of <code>config.toml</code>: <code>-1</code> if the month starts a day later than planned, <code>1</code> if it starts a day earlier.</p>
 </section>
 
 <section id="appearance">
@@ -232,7 +250,8 @@ Jakarta</textarea></label>
 <ul>
   <li>The clipboard history holds text, images, and file paths. It stays on your PC, encrypted for your Windows account. Quayra skips what password managers mark as secret. Turn it off in Quayra settings, or run <b>Clear clipboard history</b>.</li>
   <li>Screen time records app names and durations for 30 days, never window titles. Turn it off or clear it on the Screen time page.</li>
-  <li>Prayer times are calculated on your PC.</li>
+  <li>The launcher finds open windows by their titles, which it never saves.</li>
+  <li>Prayer times, the Islamic date, and holidays come from your PC.</li>
   <li>The weather is off by default. It contacts <code>api.open-meteo.com</code> with coordinates rounded to about 11 km.</li>
   <li>The agenda is off by default. It contacts only the iCal address you enter, which Quayra stores encrypted and outside <code>config.toml</code>.</li>
 </ul>
