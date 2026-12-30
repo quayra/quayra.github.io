@@ -955,15 +955,15 @@ const FEATURES = [
   ["wallpapers", "Wallpapers", "16 photos in 4K", "#ee5f93", "#c62c64", "M4 5h16v14H4zm2 11.500h12l-4-6-3 4-1.500-2zM8.500 7.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3", "photo-lake-ridges"],
 ];
 const CHAPTERS = {
-  "Use it": { install: "Install", dock: "Dock", start: "Start", launcher: "Launcher", "top-bar": "Top bar", calendar: "Calendar" },
+  "Use it": { install: "Install", updates: "Updates", dock: "Dock", start: "Start", launcher: "Launcher", "top-bar": "Top bar", calendar: "Calendar" },
   "Set it up": { appearance: "Appearance", "hot-corners": "Hot corners", keyboard: "Keyboard", configuration: "Configuration file" },
   "Look it up": { privacy: "Privacy", problems: "Problems", build: "Build it yourself", credits: "Licenses and credits" },
 };
 const NOVELTIES = [
+  ["Update with one click", "Quayra downloads, checks, and installs it."],
   ["A new settings window", "Larger titles, more room, and rows you can click."],
   ["Find a setting", "The search opens its page and marks it there."],
   ["Open windows in the search", "Type a word from the title, and switch to it."],
-  ["Counts on Dock icons", "What arrived since you last used the app."],
 ];
 
 function menu(nav) {
@@ -995,7 +995,7 @@ function menu(nav) {
     footer(["docs.html", "Open the documentation"]));
   const news = make("div", { className: "sheet" },
     make("div", { className: "novelties" }, ...NOVELTIES.map(([title, text]) => link(`${home}#new`, make("b", { textContent: title }), make("small", { textContent: text })))),
-    footer([`${home}#new`, "Everything new in 0.3.0"], [`${REPOSITORY}/blob/main/CHANGELOG.md`, "Changelog"]));
+    footer([`${home}#new`, "Everything new in 0.4.0"], [`${REPOSITORY}/blob/main/CHANGELOG.md`, "Changelog"]));
 
   const sheets = make("div", { className: "sheets", id: "menu-sheets" }, features, documentation, news);
   const all = [features, documentation, news];

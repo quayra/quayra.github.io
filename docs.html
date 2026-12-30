@@ -42,6 +42,7 @@
     <strong>Use it</strong>
     <ul>
       <li><a href="#install">Install</a></li>
+      <li><a href="#updates">Updates</a></li>
       <li><a href="#dock">Dock</a></li>
       <li><a href="#start">Start</a></li>
       <li><a href="#launcher">Launcher</a></li>
@@ -80,6 +81,19 @@
 </ol>
 <p>To start Quayra with Windows, turn on <b>Start with Windows</b> on the first page of Quayra settings. The switch also shows when Task Manager has turned the startup entry off.</p>
 <p>Remove Quayra in Windows settings under Apps. Your settings in <code>%APPDATA%\Quayra</code> are kept.</p>
+</section>
+
+<section id="updates">
+<h2>Updates</h2>
+<p>The About page, at the end of Quayra settings, shows your version. A click on the version at the top left opens it too.</p>
+<ol>
+  <li>Choose <b>Check for updates</b>. If there is a newer version, the page names it and shows the size of the download.</li>
+  <li>Choose <b>Update now</b>. Quayra downloads the setup from GitHub and compares it with the SHA-256 published there. It throws away a file that does not match.</li>
+  <li>Quayra closes for a moment, installs the new version, and opens again. Your settings stay.</li>
+</ol>
+<p>To hear about new versions, turn on <b>Look for a new version once a day</b> on the same page. It is off by default. Each new version then sends one notification, and a red dot marks the About page. Quayra never installs anything without your click.</p>
+<p>Version 0.3.0 and older cannot update themselves. <a href="https://github.com/mcilhm/quayra/releases/latest">Download the new version</a> once by hand and install it over the old one. If Quayra runs from a folder other than the one of the setup, the button opens the download page instead.</p>
+<p>The About page also leads to the changes in your version, this documentation, the problem reports, donations, and the licenses.</p>
 </section>
 
 <section id="dock">
@@ -205,7 +219,7 @@
     <tr><td>Public holidays in Indonesia</td><td>Marks holidays, joint leave days, and Sundays in red, and names them below the month</td></tr>
   </tbody>
 </table></div>
-<p>The holidays and the Islamic calendar are those of the Indonesian government for 2027. Later years come with an update of Quayra. The government confirms Ramadan, Eid al-Fitr, and Eid al-Adha only shortly before. If it chooses another day, set <code>hijri_shift</code> in the <code>[calendar]</code> part of <code>config.toml</code>: <code>-1</code> if the month starts a day later than planned, <code>1</code> if it starts a day earlier.</p>
+<p>The holidays and the Islamic calendar are those of the Indonesian government for 2027. Later years come with an <a href="#updates">update</a> of Quayra. The government confirms Ramadan, Eid al-Fitr, and Eid al-Adha only shortly before. If it chooses another day, set <code>hijri_shift</code> in the <code>[calendar]</code> part of <code>config.toml</code>: <code>-1</code> if the month starts a day later than planned, <code>1</code> if it starts a day earlier.</p>
 </section>
 
 <section id="appearance">
@@ -286,6 +300,7 @@ Jakarta</textarea></label>
   <li>Screen time records app names and durations for 30 days, never window titles. Turn it off or clear it on the Screen time page.</li>
   <li>The launcher finds open windows by their titles, which it never saves.</li>
   <li>Prayer times, the Islamic date, and holidays come from your PC.</li>
+  <li>Quayra looks for updates only when you ask, unless you turn on the daily look. It contacts <code>api.github.com</code>, and <b>Update now</b> downloads the setup from GitHub.</li>
   <li>The weather is off by default. It contacts <code>api.open-meteo.com</code> with coordinates rounded to about 11 km.</li>
   <li>The agenda is off by default. It contacts only the iCal address you enter, which Quayra stores encrypted and outside <code>config.toml</code>.</li>
 </ul>
@@ -297,7 +312,7 @@ Jakarta</textarea></label>
 <p>It comes back when you quit Quayra, and also after a crash. If it does not, run this in PowerShell:</p>
 <pre tabindex="0"><code>&amp; "$env:LOCALAPPDATA\Programs\Quayra\quayra.exe" --restore</code></pre>
 <h3>Something else</h3>
-<p>Describe it in the <a href="https://github.com/mcilhm/quayra/issues">issues on GitHub</a>, with your version of Windows and of Quayra. The version is at the top of Quayra settings.</p>
+<p>Describe it in the <a href="https://github.com/mcilhm/quayra/issues">issues on GitHub</a>, with your version of Windows and of Quayra. The version is at the top of Quayra settings, and <b>Report a problem</b> on the About page leads there too.</p>
 </section>
 
 <section id="build">
